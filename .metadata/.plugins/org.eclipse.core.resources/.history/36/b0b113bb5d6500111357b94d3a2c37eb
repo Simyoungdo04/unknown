@@ -1,0 +1,27 @@
+package com.kh.unknown.board.model.vo;
+
+import java.time.LocalDateTime;
+
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+
+
+public class Board {
+	private Long boardNo;
+	@NotBlank(message="한 글자라도 들어와야함")
+	@Size(max=30, message="너무 길어")
+	private String boardTitle;
+	@NotBlank(message="한 글자라도 들어와야함")
+	private String boardContent;
+	@NotBlank
+	private int boardQuestion;
+	@NotBlank(message="한 글자라도 들어와야함")
+	@Size(max=30, message="너무 길어")
+	private String boardPwd;
+	@Size(max=30, message="너무 길어")
+	private String boardHint;
+	private String fileUrl;
+	private LocalDateTime createDate;
+	private String modified;
+	
+}

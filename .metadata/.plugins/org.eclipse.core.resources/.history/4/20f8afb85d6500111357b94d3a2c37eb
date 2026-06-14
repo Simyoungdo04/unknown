@@ -1,0 +1,6 @@
+package com.kh.unknown.board.model.vo;
+
+
+public class Board {
+	
+}

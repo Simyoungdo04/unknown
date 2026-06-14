@@ -1,0 +1,22 @@
+package com.kh.unknown.exception;
+
+import org.springframework.http.HttpStatusCode;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.ExceptionHandler;
+import org.springframework.web.bind.annotation.RestControllerAdvice;
+
+import com.kh.unknown.api.model.dto.ApiResponse;
+import com.kh.unknown.api.model.dto.HttpState;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Slf4j
+@RestControllerAdvice
+public class GlobalExceptionHandler {
+
+	@ExceptionHandler(PostCreateException.class)
+	public ResponseEntity<ApiResponse> PostCreate(PostCreateException e) {
+		return ResponseEntity.status(HttpState.STATE_400).body(ApiResponse.createFail("게시글 작성 실패" , null));
+	}
+	
+}

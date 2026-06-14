@@ -1,0 +1,17 @@
+package com.kh.unknown.board.controller;
+
+import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+
+@CrossOrigin("/localhost:5173")
+@RestController
+@RequiredArgsConstructor
+@Slf4j
+@RequestMapping("/api/boards")
+public class BoardController {
+
+}

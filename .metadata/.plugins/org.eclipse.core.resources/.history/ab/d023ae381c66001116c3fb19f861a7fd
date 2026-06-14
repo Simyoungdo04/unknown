@@ -1,0 +1,25 @@
+package com.kh.unknown.exception.model.dto;
+
+import org.springframework.http.HttpStatus;
+
+import lombok.AllArgsConstructor;
+
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+import lombok.ToString;
+
+@NoArgsConstructor
+@AllArgsConstructor
+@Getter
+@Setter
+@ToString
+public class ApiResponse<T> {
+	private HttpState code;
+	private String msg;
+	private T data;
+	
+	public static <T> ApiResponse<T> createFail(String msg, T data) {
+		return new ApiResponse<>(code.STATE_400, HttpStatus.ACCEPTED, msg, data); 
+	}
+}

@@ -1,0 +1,5 @@
+package com.kh.unknown.auth.model;
+
+public interface AuthMapper {
+
+}

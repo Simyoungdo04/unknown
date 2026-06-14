@@ -1,0 +1,5 @@
+package com.kh.unknown.exception.model.dto;
+
+public enum HttpState {
+	STATE_200,STATA_201,STATE_202,STATE_204,STATE_400,STATE_401,STATE_404,STATE_405,STATE_500
+}

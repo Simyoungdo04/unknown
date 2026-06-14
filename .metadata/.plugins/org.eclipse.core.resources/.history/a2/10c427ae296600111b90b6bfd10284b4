@@ -1,0 +1,5 @@
+package com.kh.unknown.token.model.dao;
+
+public class TokenMapper {
+
+}

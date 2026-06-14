@@ -1,0 +1,27 @@
+package com.kh.unknown.api.model.dto;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.http.HttpStatusCode;
+
+import lombok.Getter;
+import lombok.RequiredArgsConstructor;
+
+@Getter
+public enum HttpState {
+	STATE_200(HttpStatus.OK),
+	STATE_201(HttpStatus.CREATED),
+	STATE_202(202),
+	STATE_204(204),
+	STATE_400(400),
+	STATE_401(401),
+	STATE_403(403),
+	STATE_404(404),
+	STATE_405(405),
+	STATE_500(500);
+	
+	private final int code;
+	
+	HttpState(HttpStatus code){
+		this.code = code;
+	}
+}

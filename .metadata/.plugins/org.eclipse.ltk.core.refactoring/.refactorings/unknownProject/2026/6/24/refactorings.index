@@ -1,0 +1,4 @@
+1781240636743	Rename resource 'ErrorResponse.java'
+1781240673687	Move 'model' to 'api'
+1781244855862	Move 'JwtFilter.java' to 'filter'
+1781245303230	Move 'AuthMapper.java' to 'dao'

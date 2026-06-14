@@ -1,0 +1,5 @@
+package com.kh.unknown.admin.model.vo;
+
+public class Admin {
+
+}

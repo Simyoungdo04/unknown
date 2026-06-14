@@ -1,0 +1,5 @@
+package com.kh.unknown.exception.model.dto;
+
+public class ErrorResponse {
+
+}

@@ -1,0 +1,23 @@
+package com.kh.unknown.exception.model.dto;
+
+import lombok.AllArgsConstructor;
+
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+import lombok.ToString;
+
+@NoArgsConstructor
+@AllArgsConstructor
+@Getter
+@Setter
+@ToString
+public class ErrorResponse<T> {
+	private HttpState code;
+	private String msg;
+	private T data;
+	
+	public static <T> ErrorResponse<T> createFail(String msg, T data) {
+		return new ErrorResponse<>(code.STATE_400, msg, data); 
+	}
+}

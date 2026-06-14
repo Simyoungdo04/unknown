@@ -1,0 +1,16 @@
+package com.kh.unknown.auth.controller;
+
+@RequestMapping("/api/auth")
+@Slf4j
+@RestController
+@RequiredArgsConstructor
+public class AuthController {
+	
+	private final AuthService authService;
+	
+	@PostMapping("/login")
+	public ResponseEntity<?> login(@RequestBody @Valid LoginRequestDto lrd){
+		LoginResponse res = authService.login(lrd);	
+		return ResponseEntity.ok(res);
+	}
+}

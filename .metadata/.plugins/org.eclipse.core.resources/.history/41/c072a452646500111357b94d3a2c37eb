@@ -1,0 +1,26 @@
+package com.kh.unknown.board.model.dao;
+
+import org.apache.ibatis.annotations.Insert;
+import org.apache.ibatis.annotations.Mapper;
+
+import com.kh.unknown.board.model.vo.Board;
+
+@Mapper
+public interface BoardMapper {
+
+	@Insert("INSERT INTO UNKNOWN_BOARD VALUES (SEQ_UBN.NEXTVAL, #{boardTitle}, #{boardContent}, #{boardQuestion}, #{boardPwd}, #{boardHint}, #{fileUrl}, SYSDATE, 'N')")
+	int save(Board board);
+	
+	@Select("""
+				SELECT
+		BOARD_NO
+	 ,	BOARD_TITLE
+	 ,	CREATE_DATE
+  FROM
+  		UNKNOWN_BOARD
+ WHERE
+ 	    NOT EXISTS (SELECT 1 FROM DELETE_BOARD WHERE BOARD_NO = REF_BNO)
+			""")
+	
+	
+}

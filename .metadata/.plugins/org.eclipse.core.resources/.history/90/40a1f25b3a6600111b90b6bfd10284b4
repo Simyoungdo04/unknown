@@ -1,0 +1,27 @@
+package com.kh.unknown.admin.model.service;
+
+import org.springframework.stereotype.Service;
+
+import com.kh.unknown.admin.model.dao.AdminMapper;
+import com.kh.unknown.admin.model.dto.AdminDto;
+import com.kh.unknown.admin.model.vo.Admin;
+
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+
+@Slf4j
+@Service
+@RequiredArgsConstructor
+public class AdminService {
+
+	private final AdminMapper adminMapper;
+	
+	public void signup(AdminDto admin) {
+		
+		int count = adminMapper.findAdminIdCount(admin.getAdminId());
+		
+		
+		
+	}
+	
+}

@@ -1,0 +1,39 @@
+package com.kh.unknown.board.model.service;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.kh.unknown.board.model.dao.BoardMapper;
+import com.kh.unknown.board.model.dto.BoardDto;
+import com.kh.unknown.board.model.vo.Board;
+
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+
+@Service
+@RequiredArgsConstructor
+@Slf4j
+public class BoardService {
+
+	private final BoardMapper boardMapper;
+	
+	public void save(BoardDto board) {
+		
+		Board boardEntity = Board.builder()
+				.boardTitle(board.getBoardTitle())
+				.boardContent(board.getBoardContent())
+				.boardQuestion(board.getBoardQuestion())
+				.boardPwd(board.getBoardPwd())
+				.boardHint(board.getBoardHint())
+				.fileUrl(board.getFileUrl())
+				.build();
+		
+		boardMapper.save(boardEntity);
+		
+	}
+	
+	public List<BoardDto> findAll(){
+		List<BoardDto> boards = boardMapper.findAll();
+	}
+}

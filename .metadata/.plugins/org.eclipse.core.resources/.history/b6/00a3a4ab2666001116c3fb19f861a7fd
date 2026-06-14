@@ -1,0 +1,5 @@
+package com.kh.unknown.auth.model.vo;
+
+public class CustomUserDetails {
+
+}

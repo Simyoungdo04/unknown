@@ -1,0 +1,5 @@
+package com.kh.unknown.auth.model.dto;
+
+public class LoginRequestDto {
+
+}

@@ -1,0 +1,5 @@
+package com.kh.unknown.board.model.dao;
+
+public interface BoardMapper {
+
+}
